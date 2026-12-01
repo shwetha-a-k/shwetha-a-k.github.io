@@ -4,126 +4,185 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Shwetha A K | Economics and Data Science</title>
-  <meta name="description" content="Shwetha A K, BSc Economics (Data Science) (Honours) student at Shiv Nadar University Chennai. Interests in game theory, behavioural economics, and trade networks.">
+  <meta name="description" content="Shwetha A K, economics student at Shiv Nadar University Chennai (class of 2028). Interests in game theory, behavioural economics, international trade, and trade networks.">
   <style>
     :root {
-      --ink: #1f2933;
-      --muted: #5f6b7a;
-      --accent: #1d4e89;
-      --line: #e3e8ef;
-      --bg: #ffffff;
-      --soft: #f5f7fa;
+      --navy: #0f1d33;
+      --navy-2: #1b2f52;
+      --gold: #b8914a;
+      --gold-soft: #f3ead8;
+      --ink: #1d2433;
+      --muted: #5d6679;
+      --line: #e4e7ee;
+      --paper: #fbfaf7;
+      --card: #ffffff;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 76px; }
     body {
       margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: var(--sans);
       color: var(--ink);
-      background: var(--bg);
-      line-height: 1.6;
+      background: var(--paper);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+    a { color: var(--navy-2); text-decoration: none; transition: color .2s ease; }
+    a:hover { color: var(--gold); }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 28px; }
 
+    /* Navigation */
     nav {
       position: sticky;
       top: 0;
-      background: rgba(255, 255, 255, 0.96);
-      border-bottom: 1px solid var(--line);
-      z-index: 10;
+      z-index: 20;
+      background: rgba(15, 29, 51, 0.96);
+      backdrop-filter: blur(6px);
     }
     nav .container {
       display: flex;
       flex-wrap: wrap;
-      gap: 18px;
+      justify-content: center;
+      gap: 6px 22px;
       padding-top: 14px;
       padding-bottom: 14px;
-      font-size: 0.95rem;
+      font-size: 0.86rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
     }
-    nav a { color: var(--ink); }
+    nav a { color: #d9e0ec; }
+    nav a:hover { color: var(--gold); }
 
-    header { padding: 64px 0 40px; border-bottom: 1px solid var(--line); }
-    header h1 { font-size: 2.4rem; margin: 0 0 8px; letter-spacing: -0.02em; }
-    .role { font-size: 1.05rem; color: var(--muted); margin: 0 0 14px; }
-    .tagline { font-size: 1.15rem; margin: 0 0 22px; max-width: 640px; }
+    /* Hero */
+    header {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(184, 145, 74, 0.22), transparent 45%),
+        linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+      color: #ffffff;
+      padding: 88px 0 80px;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin: 0 0 14px;
+    }
+    header h1 {
+      font-family: var(--serif);
+      font-size: 3.2rem;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      margin: 0 0 12px;
+    }
+    .role { font-size: 1.05rem; color: #c9d3e3; margin: 0 0 22px; }
+    .tagline {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 1.3rem;
+      color: #eef2f8;
+      max-width: 640px;
+      margin: 0 0 32px;
+    }
     .contact-links a {
       display: inline-block;
-      margin: 0 14px 8px 0;
-      padding: 7px 14px;
-      border: 1px solid var(--accent);
+      margin: 0 12px 10px 0;
+      padding: 9px 18px;
+      border: 1px solid rgba(184, 145, 74, 0.8);
       border-radius: 999px;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
+      color: #ffffff;
     }
-    .contact-links a:hover { background: var(--accent); color: #fff; text-decoration: none; }
+    .contact-links a:hover { background: var(--gold); border-color: var(--gold); color: var(--navy); }
 
-    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    /* Sections */
+    section { padding: 72px 0; border-bottom: 1px solid var(--line); }
     section:last-of-type { border-bottom: none; }
     h2 {
-      font-size: 1.4rem;
-      margin: 0 0 22px;
-      letter-spacing: -0.01em;
-      color: var(--accent);
+      font-family: var(--serif);
+      font-size: 2rem;
+      font-weight: 400;
+      color: var(--navy);
+      margin: 0 0 8px;
     }
-    h3 { font-size: 1.12rem; margin: 0 0 6px; }
-    .meta { font-size: 0.92rem; color: var(--muted); margin: 0 0 12px; }
+    .section-intro {
+      color: var(--muted);
+      margin: 0 0 32px;
+      max-width: 640px;
+    }
+    h3 { font-size: 1.15rem; margin: 0 0 6px; color: var(--navy); font-weight: 600; }
+    .meta { font-size: 0.9rem; color: var(--muted); margin: 0 0 14px; }
     p { margin: 0 0 14px; }
+    .lead { font-size: 1.08rem; color: var(--ink); }
 
+    /* Cards */
     .card {
-      background: var(--soft);
+      background: var(--card);
       border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 24px 26px;
-      margin-bottom: 22px;
+      border-top: 3px solid var(--gold);
+      border-radius: 4px;
+      padding: 30px 32px;
+      margin-bottom: 26px;
+      box-shadow: 0 1px 2px rgba(15, 29, 51, 0.04);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 29, 51, 0.08);
     }
     .label {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.74rem;
       font-weight: 600;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--accent);
-      margin-right: 8px;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      margin-bottom: 8px;
     }
     .tag {
       display: inline-block;
-      font-size: 0.78rem;
-      padding: 3px 10px;
+      font-size: 0.76rem;
+      letter-spacing: 0.02em;
+      padding: 4px 12px;
       border-radius: 999px;
-      background: #e6eef8;
-      color: var(--accent);
-      margin: 4px 6px 0 0;
+      background: var(--gold-soft);
+      color: #6b4f1d;
+      margin: 6px 6px 0 0;
     }
-    .tag.wip { background: #fff4e0; color: #8a5a00; }
+    .tag.wip { background: var(--navy); color: #ffffff; }
 
-    ul { padding-left: 20px; margin: 0 0 14px; }
+    ul { padding-left: 20px; margin: 0 0 8px; }
     li { margin-bottom: 8px; }
 
-    .skills-grid {
+    /* Grids */
+    .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-      gap: 18px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
     }
-    .skills-grid div {
-      background: var(--soft);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 18px 20px;
-    }
-    .skills-grid h3 { font-size: 1rem; }
+    .grid .card { margin-bottom: 0; }
 
+    .award { color: var(--gold); font-weight: 600; }
+
+    /* Footer */
     footer {
-      padding: 28px 0;
+      background: var(--navy);
+      color: #c9d3e3;
+      padding: 32px 0;
       font-size: 0.9rem;
-      color: var(--muted);
       text-align: center;
+      letter-spacing: 0.03em;
     }
 
-    @media (max-width: 600px) {
-      header h1 { font-size: 1.9rem; }
-      nav .container { gap: 12px; font-size: 0.88rem; }
-      .card { padding: 20px; }
+    @media (max-width: 640px) {
+      header { padding: 60px 0 56px; }
+      header h1 { font-size: 2.3rem; }
+      section { padding: 52px 0; }
+      h2 { font-size: 1.7rem; }
+      .card { padding: 24px 22px; }
+      nav .container { font-size: 0.78rem; gap: 6px 14px; }
     }
   </style>
 </head>
@@ -138,14 +197,16 @@
     <a href="#competitions">Competitions</a>
     <a href="#skills">Skills</a>
     <a href="#education">Education</a>
+    <a href="#languages">Languages</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
 <header>
   <div class="container">
+    <p class="eyebrow">Economics · Data Science · Research</p>
     <h1>Shwetha A K</h1>
-    <p class="role">BSc Economics (Data Science) (Honours), Shiv Nadar University Chennai</p>
+    <p class="role">BSc Economics (Data Science) (Honours), Shiv Nadar University Chennai · Class of 2028</p>
     <p class="tagline">Economics and data science student working on game theory, behavioural economics, and trade networks.</p>
     <div class="contact-links">
       <a href="mailto:akshwetha2007@gmail.com">Email</a>
@@ -158,14 +219,18 @@
 <section id="about">
   <div class="container">
     <h2>About</h2>
-    <p>I am a second-year BSc Economics (Data Science) (Honours) student at Shiv Nadar University Chennai. My interests lie in game theory and behavioural economics, particularly how people make strategic choices under uncertainty and where their decisions depart from simple rational models.</p>
-    <p>I use R for data analysis, with working knowledge of Python and SQL. I am also the scriptwriting and research coordinator for Veritas, my college's podcast.</p>
+    <p class="section-intro">Who I am and what I am working toward.</p>
+    <p class="lead">Hello! I am Shwetha, an economics student at Shiv Nadar University Chennai, class of 2028.</p>
+    <p>Until graduation, I am building foundations in microeconomics, macroeconomics, mathematics, statistics, basic econometrics, finance, and developmental economics, with attention to both global and Indian perspectives. I am also gaining practical skills in data analysis, machine learning, Excel analysis, and econometric modelling, using Python, R, and SQL to work on real-world economic problems.</p>
+    <p>Outside coursework, I work on my teamwork through business case competitions and on my own research, while building problem-solving skills and creativity.</p>
+    <p>I plan to continue my studies after my undergraduate degree, with a Master's and, if my interest continues, a PhD. I want to keep growing both my technical and interpersonal skills.</p>
   </div>
 </section>
 
 <section id="work">
   <div class="container">
     <h2>Featured Work</h2>
+    <p class="section-intro">Selected projects, from team research to individual analysis.</p>
 
     <div class="card">
       <span class="label">Team project</span>
@@ -183,10 +248,10 @@
       <span class="label">Endsem practical</span>
       <h3>Pearl Millet Irrigation Analysis</h3>
       <p class="meta">Data Science course · Score: 99/100</p>
-      <p>I completed this as my endsem practical, analysing district-level agricultural data from Tamil Nadu (1990 to 2015). The work covered data cleaning, descriptive statistics, outlier detection, a Welch t-test, and a regression of yield on irrigation and fertiliser, followed by a short report.</p>
+      <p>I completed this as my endsem practical in Python, analysing district-level agricultural data from Tamil Nadu (1990 to 2015). The work covered data cleaning, descriptive statistics, outlier detection, a Welch t-test, and a regression of yield on irrigation and fertiliser, followed by a short report.</p>
       <p><strong>AI use:</strong> This practical was completed with AI assistance. I used Claude and Antigravity. Antigravity generated the cleaned dataset and the initial analysis, and Claude wrote the reference code, checked the outputs against the question's rules, and helped draft the report. One incorrect result was caught and corrected during this check.</p>
       <p><strong>Course link:</strong> The statistical tests and regression connect to my econometrics coursework.</p>
-      <span class="tag">R</span><span class="tag">Regression</span><span class="tag">Hypothesis Testing</span>
+      <span class="tag">Python</span><span class="tag">Regression</span><span class="tag">Hypothesis Testing</span>
     </div>
 
     <div class="card">
@@ -206,6 +271,12 @@
 <section id="research">
   <div class="container">
     <h2>Research and Areas of Interest</h2>
+    <p class="section-intro">The questions that drive my reading and my work.</p>
+
+    <div class="card">
+      <h3>International Trade</h3>
+      <p>How countries connect through trade, and what their position in the global network reveals about their economic integration. My current research on India's trade policy since liberalisation is my main way of studying this topic.</p>
+    </div>
     <div class="card">
       <h3>Game Theory</h3>
       <p>Strategic interaction, equilibrium analysis, and simulation-based modelling. I have studied normal-form games, Bayesian games, and mixed strategies in EC2035.</p>
@@ -224,30 +295,44 @@
 <section id="veritas">
   <div class="container">
     <h2>Veritas: The SNUC Podcast</h2>
+    <p class="section-intro">The student podcast of Shiv Nadar University Chennai.</p>
     <div class="card">
-      <h3>Scriptwriting and Research Coordinator <span class="meta">(ongoing)</span></h3>
+      <span class="label">Full-time · Mar 2026 to Present</span>
+      <h3>Scriptwriting and Research Vertical Coordinator</h3>
+      <p class="meta">Chennai, Tamil Nadu · On-site</p>
       <ul>
         <li>Draft interview scripts and help decide the questions for guests.</li>
-        <li>Write scripts for Instagram reels that promote Veritas and create content for its channel.</li>
+        <li>Write Instagram reel scripts that promote Veritas and create content for its channel.</li>
+        <li>Core member, leading research and scriptwriting for the podcast.</li>
       </ul>
+      <span class="tag">Community Management</span><span class="tag">Research Skills</span><span class="tag">Writing</span><span class="tag">Creative Strategy</span><span class="tag">Team Coordination</span><span class="tag">Teamwork</span>
     </div>
   </div>
 </section>
 
 <section id="competitions">
   <div class="container">
-    <h2>Competitions</h2>
+    <h2>Competitions and Awards</h2>
+    <p class="section-intro">Case competitions and ideathons where I worked in teams under time pressure.</p>
     <div class="card">
-      <h3>Science Ideathon <span class="meta">· SNUC Science Club · Team of three</span></h3>
-      <p><strong>2nd Place.</strong> Proposed a B2B textile-waste upcycling platform, including quality-control training and industry-specific workflows.</p>
+      <h3>Science Ideathon</h3>
+      <p class="meta">SNUC Science Club · Team of three</p>
+      <p><span class="award">2nd Place.</span> Proposed a B2B textile-waste upcycling platform, including quality-control training and industry-specific workflows.</p>
     </div>
     <div class="card">
-      <h3>Strategia Case Quest <span class="meta">· Loyola College Chennai · Team of three</span></h3>
-      <p><strong>Round 2.</strong> Prepared an overnight solution deck covering organisational restructuring, crisis strategy, capex ROI and payback, and business valuation under several exit scenarios.</p>
+      <h3>Strategia Case Quest</h3>
+      <p class="meta">Loyola College Chennai · Team of three</p>
+      <p><span class="award">Round 2.</span> Prepared an overnight solution deck covering organisational restructuring, crisis strategy, capex ROI and payback, and business valuation under several exit scenarios.</p>
     </div>
     <div class="card">
-      <h3>B2C Marketing Case <span class="meta">· IIM Indore · Team of three</span></h3>
-      <p><strong>Round 2.</strong> Developed short- and long-term crisis-response strategies for a cosmetics brand.</p>
+      <h3>B2C Marketing Case</h3>
+      <p class="meta">IIM Indore · Team of three</p>
+      <p><span class="award">Round 2.</span> Developed short- and long-term crisis-response strategies for a cosmetics brand.</p>
+    </div>
+    <div class="card">
+      <h3>SOF Commerce Olympiad</h3>
+      <p class="meta">Class 12</p>
+      <p><span class="award">6th school rank, 17th zonal rank, 215th international rank.</span> Scored 45 out of 50.</p>
     </div>
   </div>
 </section>
@@ -255,18 +340,19 @@
 <section id="skills">
   <div class="container">
     <h2>Skills</h2>
-    <div class="skills-grid">
-      <div>
+    <p class="section-intro">Tools and methods I use in my coursework and projects.</p>
+    <div class="grid">
+      <div class="card">
         <h3>Programming and Tools</h3>
-        <p>R (primary)<br>Python (basic)<br>SQL (basic)</p>
+        <p>R (intermediate)<br>Python (basic)<br>SQL (basic)<br>Excel analysis</p>
       </div>
-      <div>
-        <h3>Economics</h3>
-        <p>Game theory, econometrics, microeconomics, macroeconomics, mathematical economics, money and banking, accounting</p>
+      <div class="card">
+        <h3>Economics and Methods</h3>
+        <p>Game theory, econometrics, econometric modelling, microeconomics, macroeconomics, mathematical economics, money and banking, accounting, data analysis, machine learning basics</p>
       </div>
-      <div>
-        <h3>Other</h3>
-        <p>Research writing, scriptwriting, and using AI tools for coding, with the analysis done by me</p>
+      <div class="card">
+        <h3>Professional</h3>
+        <p>Community management, research skills, writing, creative strategy, team coordination, teamwork, problem-solving</p>
       </div>
     </div>
   </div>
@@ -275,14 +361,76 @@
 <section id="education">
   <div class="container">
     <h2>Education</h2>
+    <p class="section-intro">Academic background and activities.</p>
     <div class="card">
       <h3>Shiv Nadar University Chennai</h3>
-      <p class="meta">BSc Economics (Data Science) (Honours) · 2025 to 2028 (expected)</p>
-      <p>CGPA: 9.558 / 10</p>
+      <p class="meta">Bachelor of Science, Economics (Data Science) (Honours) · Jul 2025 to Apr 2028</p>
+      <p>CGPA: 9.558 / 10 (current)</p>
+      <p>Core member (lead researcher and scriptwriter) for Veritas: The SNUC Podcast.</p>
     </div>
     <div class="card">
-      <h3>P. S. Senior Secondary School, Mylapore</h3>
-      <p class="meta">Class XII · 96%</p>
+      <h3>P. S. Senior Secondary School</h3>
+      <p class="meta">Class 12, Economics · Jun 2013 to Apr 2025 · 96%</p>
+      <p><strong>Activities and societies:</strong> EconUnited International Economics Club, Model United Nations, and Debate.</p>
+      <ul>
+        <li>Member of the school's student council team.</li>
+        <li>Member of the financial team and the admin staff of the AIPPM committee, Clarion '23 PS Model United Nations.</li>
+        <li>Member of the school magazine's editorial team.</li>
+        <li>Economics debate event head, PS AMBLE '24.</li>
+        <li>Member of the organising committee, Renaissance '24.</li>
+        <li>Judge for TED Talk, Renaissance '24.</li>
+        <li>Member of PS MUN Society (PS MUNSOC).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="languages">
+  <div class="container">
+    <h2>Languages</h2>
+    <p class="section-intro">Languages I speak and am learning.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>English</h3>
+        <p class="meta">Professional proficiency</p>
+      </div>
+      <div class="card">
+        <h3>Tamil</h3>
+        <p class="meta">Mother tongue</p>
+      </div>
+      <div class="card">
+        <h3>French</h3>
+        <p class="meta">Elementary proficiency · Duolingo score 24</p>
+      </div>
+      <div class="card">
+        <h3>Korean</h3>
+        <p class="meta">Elementary proficiency · Duolingo score 15</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="interests">
+  <div class="container">
+    <h2>Beyond the Classroom</h2>
+    <p class="section-intro">What I do outside my studies.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Reading</h3>
+        <p>An avid reader of both fiction and non-fiction.</p>
+      </div>
+      <div class="card">
+        <h3>Music</h3>
+        <p>Music is my therapy.</p>
+      </div>
+      <div class="card">
+        <h3>Tutoring</h3>
+        <p>I enjoy tutoring people in economics.</p>
+      </div>
+      <div class="card">
+        <h3>Note-making</h3>
+        <p>I have a knack for making comprehensive notes.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -290,11 +438,11 @@
 <section id="contact">
   <div class="container">
     <h2>Contact</h2>
-    <p>I am open to conversations about research, internships, and collaborations in economics and data science.</p>
+    <p class="section-intro">I am open to collaborations in the economics field, and I would love to connect with people who have different perspectives.</p>
     <div class="contact-links">
-      <a href="mailto:akshwetha2007@gmail.com">Email</a>
-      <a href="https://www.linkedin.com/in/a-k-shwetha/" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/shwetha-a-k" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:akshwetha2007@gmail.com" style="color: var(--navy); border-color: var(--navy);">Email</a>
+      <a href="https://www.linkedin.com/in/a-k-shwetha/" target="_blank" rel="noopener" style="color: var(--navy); border-color: var(--navy);">LinkedIn</a>
+      <a href="https://github.com/shwetha-a-k" target="_blank" rel="noopener" style="color: var(--navy); border-color: var(--navy);">GitHub</a>
     </div>
   </div>
 </section>
