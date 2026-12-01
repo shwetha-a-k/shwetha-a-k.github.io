@@ -7,15 +7,12 @@
   <meta name="description" content="Shwetha A K, economics student at Shiv Nadar University Chennai (class of 2028). Interests in game theory, behavioural economics, international trade, and trade networks.">
   <style>
     :root {
-      --rose: #c97b84;
-      --rose-2: #d9969d;
-      --burgundy: #5c1f2e;
-      --blush: #f6e3e0;
-      --paper: #faf6ef;
+      --taupe: #463f3aff;
+      --grey-olive: #8a817cff;
+      --silver: #bcb8b1ff;
+      --parchment: #f4f3eeff;
+      --powder-blush: #e0afa0ff;
       --card: #ffffff;
-      --ink: #2b2226;
-      --muted: #6e5f64;
-      --line: #eadfd6;
       --serif: Georgia, "Times New Roman", serif;
       --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
@@ -24,13 +21,13 @@
     body {
       margin: 0;
       font-family: var(--sans);
-      color: var(--ink);
-      background: var(--paper);
+      color: var(--taupe);
+      background: var(--parchment);
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--burgundy); text-decoration: none; transition: color .2s ease; }
-    a:hover { color: var(--rose); }
+    a { color: var(--taupe); text-decoration: none; transition: color .2s ease; }
+    a:hover { color: var(--grey-olive); }
     .container { max-width: 900px; margin: 0 auto; padding: 0 28px; }
 
     /* Navigation */
@@ -38,9 +35,9 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(201, 123, 132, 0.97);
+      background: rgba(224, 175, 160, 0.97);
       backdrop-filter: blur(6px);
-      border-bottom: 1px solid rgba(92, 31, 46, 0.25);
+      border-bottom: 1px solid var(--silver);
     }
     nav .container {
       display: flex;
@@ -53,24 +50,24 @@
       letter-spacing: 0.04em;
       text-transform: uppercase;
     }
-    nav a { color: #ffffff; }
-    nav a:hover { color: var(--burgundy); }
+    nav a { color: var(--taupe); }
+    nav a:hover { color: #ffffff; }
 
     /* Hero */
     header {
       background:
-        radial-gradient(circle at 88% 18%, rgba(92, 31, 46, 0.22), transparent 45%),
-        linear-gradient(135deg, var(--rose) 0%, var(--rose-2) 100%);
-      color: #ffffff;
+        radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.35), transparent 45%),
+        linear-gradient(135deg, var(--powder-blush) 0%, #efc8bc 100%);
+      color: var(--taupe);
       padding: 88px 0 80px;
     }
     .eyebrow {
       font-size: 0.8rem;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: #ffffff;
+      color: var(--grey-olive);
       margin: 0 0 14px;
-      opacity: 0.9;
+      font-weight: 600;
     }
     header h1 {
       font-family: var(--serif);
@@ -78,14 +75,14 @@
       font-weight: 400;
       letter-spacing: -0.01em;
       margin: 0 0 12px;
-      color: #ffffff;
+      color: var(--taupe);
     }
-    .role { font-size: 1.05rem; color: #ffffff; margin: 0 0 22px; }
+    .role { font-size: 1.05rem; color: var(--taupe); margin: 0 0 22px; }
     .tagline {
       font-family: var(--serif);
       font-style: italic;
       font-size: 1.3rem;
-      color: #ffffff;
+      color: var(--taupe);
       max-width: 640px;
       margin: 0 0 32px;
     }
@@ -93,47 +90,47 @@
       display: inline-block;
       margin: 0 12px 10px 0;
       padding: 9px 18px;
-      border: 1px solid rgba(255, 255, 255, 0.85);
+      border: 1px solid var(--taupe);
       border-radius: 999px;
       font-size: 0.9rem;
-      color: #ffffff;
+      color: var(--taupe);
     }
-    .contact-links a:hover { background: #ffffff; border-color: #ffffff; color: var(--burgundy); }
+    .contact-links a:hover { background: var(--taupe); border-color: var(--taupe); color: var(--parchment); }
 
     /* Sections */
-    section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    section { padding: 72px 0; border-bottom: 1px solid var(--silver); }
     section:last-of-type { border-bottom: none; }
     h2 {
       font-family: var(--serif);
       font-size: 2rem;
       font-weight: 400;
-      color: var(--burgundy);
+      color: var(--taupe);
       margin: 0 0 8px;
     }
     .section-intro {
-      color: var(--muted);
+      color: var(--grey-olive);
       margin: 0 0 32px;
       max-width: 640px;
     }
-    h3 { font-size: 1.15rem; margin: 0 0 6px; color: var(--burgundy); font-weight: 600; }
-    .meta { font-size: 0.9rem; color: var(--muted); margin: 0 0 14px; }
+    h3 { font-size: 1.15rem; margin: 0 0 6px; color: var(--taupe); font-weight: 600; }
+    .meta { font-size: 0.9rem; color: var(--grey-olive); margin: 0 0 14px; }
     p { margin: 0 0 14px; }
-    .lead { font-size: 1.08rem; color: var(--ink); }
+    .lead { font-size: 1.08rem; color: var(--taupe); }
 
     /* Cards */
     .card {
       background: var(--card);
-      border: 1px solid var(--line);
-      border-top: 3px solid var(--burgundy);
+      border: 1px solid var(--silver);
+      border-top: 3px solid var(--powder-blush);
       border-radius: 4px;
       padding: 30px 32px;
       margin-bottom: 26px;
-      box-shadow: 0 1px 2px rgba(92, 31, 46, 0.05);
+      box-shadow: 0 1px 2px rgba(70, 63, 58, 0.05);
       transition: transform .25s ease, box-shadow .25s ease;
     }
     .card:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(92, 31, 46, 0.10);
+      box-shadow: 0 10px 24px rgba(70, 63, 58, 0.10);
     }
     .label {
       display: inline-block;
@@ -141,7 +138,7 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.14em;
-      color: var(--burgundy);
+      color: var(--grey-olive);
       margin-bottom: 8px;
     }
     .tag {
@@ -150,11 +147,12 @@
       letter-spacing: 0.02em;
       padding: 4px 12px;
       border-radius: 999px;
-      background: var(--blush);
-      color: var(--burgundy);
+      background: var(--parchment);
+      border: 1px solid var(--silver);
+      color: var(--taupe);
       margin: 6px 6px 0 0;
     }
-    .tag.wip { background: var(--rose); color: #ffffff; }
+    .tag.wip { background: var(--taupe); border-color: var(--taupe); color: var(--parchment); }
 
     ul { padding-left: 20px; margin: 0 0 8px; }
     li { margin-bottom: 8px; }
@@ -167,12 +165,12 @@
     }
     .grid .card { margin-bottom: 0; }
 
-    .award { color: var(--burgundy); font-weight: 600; }
+    .award { color: var(--taupe); font-weight: 600; }
 
     /* Footer */
     footer {
-      background: var(--rose);
-      color: #ffffff;
+      background: var(--taupe);
+      color: var(--silver);
       padding: 32px 0;
       font-size: 0.9rem;
       text-align: center;
@@ -443,9 +441,9 @@
     <h2>Contact</h2>
     <p class="section-intro">I am open to collaborations in the economics field, and I would love to connect with people who have different perspectives.</p>
     <div class="contact-links">
-      <a href="mailto:akshwetha2007@gmail.com" style="color: var(--burgundy); border-color: var(--burgundy);">Email</a>
-      <a href="https://www.linkedin.com/in/a-k-shwetha/" target="_blank" rel="noopener" style="color: var(--burgundy); border-color: var(--burgundy);">LinkedIn</a>
-      <a href="https://github.com/shwetha-a-k" target="_blank" rel="noopener" style="color: var(--burgundy); border-color: var(--burgundy);">GitHub</a>
+      <a href="mailto:akshwetha2007@gmail.com" style="color: var(--taupe); border-color: var(--taupe);">Email</a>
+      <a href="https://www.linkedin.com/in/a-k-shwetha/" target="_blank" rel="noopener" style="color: var(--taupe); border-color: var(--taupe);">LinkedIn</a>
+      <a href="https://github.com/shwetha-a-k" target="_blank" rel="noopener" style="color: var(--taupe); border-color: var(--taupe);">GitHub</a>
     </div>
   </div>
 </section>
